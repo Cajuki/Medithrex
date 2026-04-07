@@ -1,0 +1,53 @@
+<?php
+
+require_once 'auth.php';
+require_once 'db.php';
+
+requireAdmin();
+
+if (($_SERVER['HTTP_X_REQUESTED_WITH'] ?? '') !== 'XMLHttpRequest') {
+    adminJsonResponse(false, 'Invalid request.', [], 400);
+}
+
+$id = (int)($_GET['id'] ?? 0);
+if ($id < 1) {
+    adminJsonResponse(false, 'Invalid quote ID.', [], 422);
+}
+
+try {
+    /* Fetch reference for the response message */
+    $stmt = $pdo->prepare("SELECT reference, status FROM quote_requests WHERE id = :id LIMIT 1");
+    $stmt->execute([':id' => $id]);
+    $quote = $stmt->fetch();
+
+    if (!$quote) {
+        adminJsonResponse(false, 'Quote not found.', [], 404);
+    }
+
+    /*
+     * Soft-delete: mark as deleted in admin_notes and close the status.
+     * The record is preserved for the audit trail.
+     * CASCADE on quote_request_items and quote_attachments means a true
+     * hard DELETE would clean up child rows automatically.
+     */
+    $del = $pdo->prepare("
+        UPDATE quote_requests
+        SET status     = 'closed',
+            admin_notes = CONCAT(COALESCE(admin_notes,''), :note),
+            updated_at  = NOW()
+        WHERE id = :id
+    ");
+    $del->execute([
+        ':note' => "\n[Deleted by admin on " . date('Y-m-d H:i') . ']',
+        ':id'   => $id,
+    ]);
+
+    adminJsonResponse(
+        true,
+        'Quote ' . htmlspecialchars($quote['reference']) . ' has been removed.'
+    );
+
+} catch (PDOException $e) {
+    error_log('[admin_delete_quote] ' . $e->getMessage());
+    adminJsonResponse(false, 'Database error. Could not delete quote.', [], 500);
+}

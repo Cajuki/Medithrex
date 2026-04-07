@@ -1,0 +1,1324 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Medithrex – Your trusted partner for medical and laboratory equipment. Quality products for hospitals, clinics, and healthcare professionals." />
+  <title>About Us | Medithrex Medical & Laboratory Equipment</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=Fraunces:opsz,wght@9..144,300;9..144,400;9..144,500;9..144,600;9..144,700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+  <style>
+    /* ─── CSS Variables ─── */
+    :root {
+      --blue-900: #0a1f3c;
+      --blue-800: #0d2d5e;
+      --blue-700: #1340a0;
+      --blue-600: #1a56db;
+      --blue-500: #2563eb;
+      --blue-400: #60a5fa;
+      --blue-100: #dbeafe;
+      --blue-50:  #eff6ff;
+      --green-700: #15803d;
+      --green-600: #16a34a;
+      --green-500: #22c55e;
+      --green-100: #dcfce7;
+      --green-50:  #f0fdf4;
+      --grey-900: #111827;
+      --grey-800: #1f2937;
+      --grey-700: #374151;
+      --grey-600: #4b5563;
+      --grey-500: #6b7280;
+      --grey-400: #9ca3af;
+      --grey-300: #d1d5db;
+      --grey-200: #e5e7eb;
+      --grey-100: #f3f4f6;
+      --grey-50:  #f9fafb;
+      --white: #ffffff;
+      --shadow-sm: 0 1px 3px rgba(0,0,0,.08), 0 1px 2px rgba(0,0,0,.04);
+      --shadow-md: 0 4px 16px rgba(0,0,0,.08), 0 2px 6px rgba(0,0,0,.05);
+      --shadow-lg: 0 10px 40px rgba(0,0,0,.12), 0 4px 16px rgba(0,0,0,.06);
+      --radius-sm: 6px;
+      --radius-md: 12px;
+      --radius-lg: 20px;
+      --radius-full: 9999px;
+      --transition: 0.25s ease;
+      --transition-fast: 0.15s ease;
+    }
+
+    /* ─── Reset ─── */
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: 'DM Sans', sans-serif;
+      font-size: 1rem;
+      color: var(--grey-800);
+      background: var(--white);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+    img { max-width: 100%; display: block; }
+    a { text-decoration: none; color: inherit; }
+    ul { list-style: none; }
+
+    /* ─── Utility ─── */
+    .container { max-width: 1180px; margin: 0 auto; padding: 0 24px; }
+    .section { padding: 96px 0; }
+    .section--alt { background: var(--grey-50); }
+    .section-label {
+      display: inline-flex; align-items: center; gap: 8px;
+      font-size: .75rem; font-weight: 700; letter-spacing: .1em;
+      text-transform: uppercase; color: var(--blue-600);
+      background: var(--blue-50); padding: 5px 14px;
+      border-radius: var(--radius-full); margin-bottom: 16px;
+    }
+    .section-label i { font-size: .7rem; }
+    .section-title {
+      font-family: 'Fraunces', serif;
+      font-size: clamp(2rem, 4vw, 2.8rem);
+      font-weight: 600; line-height: 1.2;
+      color: var(--grey-900); margin-bottom: 16px;
+    }
+    .section-sub {
+      font-size: 1.05rem; color: var(--grey-600);
+      max-width: 580px; line-height: 1.7;
+    }
+    .section-header { margin-bottom: 56px; }
+    .section-header--center { text-align: center; }
+    .section-header--center .section-sub { margin: 0 auto; }
+
+    /* ─── Buttons ─── */
+    .btn {
+      display: inline-flex; align-items: center; gap: 8px;
+      padding: 12px 28px; border-radius: var(--radius-full);
+      font-size: .9rem; font-weight: 600; cursor: pointer;
+      border: 2px solid transparent; transition: all var(--transition);
+      white-space: nowrap;
+    }
+    .btn--primary {
+      background: var(--blue-600); color: var(--white);
+      border-color: var(--blue-600);
+    }
+    .btn--primary:hover { background: var(--blue-700); border-color: var(--blue-700); transform: translateY(-1px); box-shadow: 0 6px 20px rgba(26,86,219,.3); }
+    .btn--outline {
+      background: transparent; color: var(--white);
+      border-color: rgba(255,255,255,.5);
+    }
+    .btn--outline:hover { background: rgba(255,255,255,.1); border-color: var(--white); }
+    .btn--outline-blue {
+      background: transparent; color: var(--blue-600);
+      border-color: var(--blue-600);
+    }
+    .btn--outline-blue:hover { background: var(--blue-50); }
+    .btn--green {
+      background: var(--green-600); color: var(--white);
+      border-color: var(--green-600);
+    }
+    .btn--green:hover { background: var(--green-700); transform: translateY(-1px); box-shadow: 0 6px 20px rgba(22,163,74,.3); }
+    .btn--lg { padding: 15px 36px; font-size: 1rem; }
+
+    /* ─── Navbar ─── */
+    .navbar {
+      position: sticky; top: 0; z-index: 100;
+      background: rgba(255,255,255,.95);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--grey-200);
+      padding: 0 24px;
+    }
+    .navbar__inner {
+      max-width: 1180px; margin: 0 auto;
+      display: flex; align-items: center; justify-content: space-between;
+      height: 68px;
+    }
+    .navbar__logo {
+      display: flex; align-items: center; gap: 10px;
+      font-family: 'Fraunces', serif; font-size: 1.5rem; font-weight: 600;
+      color: var(--blue-800);
+    }
+    .navbar__logo-icon {
+      width: 38px; height: 38px; background: var(--blue-600);
+      border-radius: 10px; display: flex; align-items: center;
+      justify-content: center; color: var(--white); font-size: 1rem;
+    }
+    .navbar__logo span { color: var(--green-600); }
+    .navbar__links {
+      display: flex; align-items: center; gap: 32px;
+    }
+    .navbar__links a {
+      font-size: .9rem; font-weight: 500; color: var(--grey-700);
+      transition: color var(--transition-fast);
+    }
+    .navbar__links a:hover, .navbar__links a.active { color: var(--blue-600); }
+    .navbar__actions { display: flex; align-items: center; gap: 12px; }
+    .navbar__mobile-toggle {
+      display: none; background: none; border: none; cursor: pointer;
+      color: var(--grey-700); font-size: 1.3rem; padding: 4px;
+    }
+    .mobile-menu {
+      display: none; flex-direction: column; gap: 0;
+      background: var(--white); border-top: 1px solid var(--grey-200);
+      padding: 12px 24px 20px;
+    }
+    .mobile-menu.open { display: flex; }
+    .mobile-menu a {
+      font-size: .95rem; font-weight: 500; color: var(--grey-700);
+      padding: 12px 0; border-bottom: 1px solid var(--grey-100);
+      transition: color var(--transition-fast);
+    }
+    .mobile-menu a:hover { color: var(--blue-600); }
+
+    /* ─── Hero ─── */
+    .hero {
+      position: relative; min-height: 92vh;
+      display: flex; align-items: center;
+      background: linear-gradient(135deg, var(--blue-900) 0%, #0f3460 55%, #1a237e 100%);
+      overflow: hidden;
+    }
+    .hero__bg-pattern {
+      position: absolute; inset: 0; opacity: .07;
+      background-image:
+        radial-gradient(circle at 20% 50%, #60a5fa 0%, transparent 50%),
+        radial-gradient(circle at 80% 20%, #34d399 0%, transparent 40%),
+        url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23ffffff' fill-opacity='1'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+    }
+    .hero__glow {
+      position: absolute; width: 600px; height: 600px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(96,165,250,.15) 0%, transparent 70%);
+      top: -100px; right: -100px; pointer-events: none;
+    }
+    .hero__glow2 {
+      position: absolute; width: 400px; height: 400px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(52,211,153,.12) 0%, transparent 70%);
+      bottom: 50px; left: 10%; pointer-events: none;
+    }
+    .hero__content {
+      position: relative; z-index: 2;
+      max-width: 700px;
+    }
+    .hero__badge {
+      display: inline-flex; align-items: center; gap: 8px;
+      background: rgba(255,255,255,.12); backdrop-filter: blur(8px);
+      border: 1px solid rgba(255,255,255,.2);
+      color: var(--white); font-size: .78rem; font-weight: 600;
+      padding: 6px 16px; border-radius: var(--radius-full);
+      margin-bottom: 24px; letter-spacing: .05em; text-transform: uppercase;
+    }
+    .hero__badge-dot {
+      width: 6px; height: 6px; background: var(--green-500);
+      border-radius: 50%; animation: pulse 2s infinite;
+    }
+    @keyframes pulse {
+      0%, 100% { opacity: 1; transform: scale(1); }
+      50% { opacity: .6; transform: scale(1.3); }
+    }
+    .hero__title {
+      font-family: 'Fraunces', serif;
+      font-size: clamp(2.4rem, 5.5vw, 4rem);
+      font-weight: 600; line-height: 1.12;
+      color: var(--white); margin-bottom: 20px;
+    }
+    .hero__title em {
+      font-style: normal; color: #60d394;
+    }
+    .hero__sub {
+      font-size: 1.15rem; color: rgba(255,255,255,.75);
+      margin-bottom: 40px; line-height: 1.65; max-width: 560px;
+    }
+    .hero__cta { display: flex; gap: 14px; flex-wrap: wrap; }
+    .hero__stats {
+      position: relative; z-index: 2;
+      display: flex; gap: 40px; margin-top: 64px; padding-top: 48px;
+      border-top: 1px solid rgba(255,255,255,.12);
+    }
+    .hero__stat-value {
+      font-family: 'Fraunces', serif;
+      font-size: 2rem; font-weight: 600; color: var(--white);
+    }
+    .hero__stat-label {
+      font-size: .8rem; color: rgba(255,255,255,.6);
+      font-weight: 500; margin-top: 2px;
+    }
+    .hero__image-col {
+      position: absolute; right: 0; top: 0; bottom: 0;
+      width: 45%; display: flex; align-items: center;
+      justify-content: center; overflow: hidden;
+    }
+    .hero__image-overlay {
+      position: absolute; inset: 0;
+      background: linear-gradient(to right, var(--blue-900) 0%, transparent 30%);
+      z-index: 1;
+    }
+    .hero__svg-illustration {
+      width: 100%; height: 100%; object-fit: cover;
+    }
+
+    /* ─── Floating cards on hero ─── */
+    .hero__floating-card {
+      position: absolute; z-index: 3;
+      background: rgba(255,255,255,.12); backdrop-filter: blur(10px);
+      border: 1px solid rgba(255,255,255,.2);
+      border-radius: var(--radius-md); padding: 14px 18px;
+      color: var(--white);
+    }
+    .hero__floating-card--1 { bottom: 15%; left: 50%; transform: translateX(-20%); }
+    .hero__floating-card--2 { top: 20%; right: 5%; }
+    .hero__card-label { font-size: .68rem; opacity: .7; font-weight: 600; text-transform: uppercase; letter-spacing: .06em; }
+    .hero__card-value { font-family: 'Fraunces', serif; font-size: 1.2rem; font-weight: 500; }
+    .hero__card-icon { font-size: 1.1rem; margin-bottom: 4px; }
+
+    /* ─── Trust Bar ─── */
+    .trust-bar {
+      background: var(--white);
+      border-bottom: 1px solid var(--grey-200);
+      padding: 20px 0;
+    }
+    .trust-bar__inner {
+      display: flex; align-items: center; justify-content: center;
+      gap: 48px; flex-wrap: wrap;
+    }
+    .trust-bar__item {
+      display: flex; align-items: center; gap: 10px;
+      font-size: .85rem; font-weight: 600; color: var(--grey-700);
+    }
+    .trust-bar__item i { color: var(--blue-600); font-size: 1rem; }
+
+    /* ─── Story ─── */
+    .story__grid {
+      display: grid; grid-template-columns: 1fr 1fr;
+      gap: 80px; align-items: center;
+    }
+    .story__img-wrap {
+      position: relative; border-radius: var(--radius-lg); overflow: hidden;
+    }
+    .story__img-decoration {
+      position: absolute; bottom: -20px; right: -20px;
+      width: 140px; height: 140px;
+      background: var(--blue-50); border-radius: var(--radius-lg);
+      z-index: -1;
+    }
+    .story__img-badge {
+      position: absolute; bottom: 24px; left: 24px;
+      background: var(--white); border-radius: var(--radius-md);
+      padding: 14px 20px; box-shadow: var(--shadow-lg);
+      display: flex; align-items: center; gap: 12px;
+    }
+    .story__img-badge-icon {
+      width: 44px; height: 44px; background: var(--green-100);
+      border-radius: 10px; display: flex; align-items: center;
+      justify-content: center; color: var(--green-700); font-size: 1.2rem;
+    }
+    .story__img-badge-text strong {
+      display: block; font-size: 1.1rem; font-weight: 700; color: var(--grey-900);
+    }
+    .story__img-badge-text span {
+      font-size: .78rem; color: var(--grey-500); font-weight: 500;
+    }
+    .story__visual {
+      width: 100%; height: 460px;
+      background: linear-gradient(135deg, var(--blue-50) 0%, var(--green-50) 100%);
+      border-radius: var(--radius-lg);
+      display: flex; align-items: center; justify-content: center;
+      position: relative;
+    }
+    .story__icon-grid {
+      display: grid; grid-template-columns: 1fr 1fr; gap: 16px; padding: 40px;
+    }
+    .story__icon-tile {
+      background: var(--white); border-radius: var(--radius-md);
+      padding: 24px; text-align: center; box-shadow: var(--shadow-md);
+      transition: transform var(--transition);
+    }
+    .story__icon-tile:hover { transform: translateY(-4px); }
+    .story__icon-tile i { font-size: 2rem; margin-bottom: 10px; }
+    .story__icon-tile span { font-size: .82rem; font-weight: 600; color: var(--grey-700); }
+    .story__text p { margin-bottom: 16px; color: var(--grey-700); line-height: 1.8; }
+    .story__text p:last-of-type { margin-bottom: 32px; }
+
+    /* ─── MVV Section ─── */
+    .mvv__grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 28px; }
+    .mvv__card {
+      background: var(--white); border-radius: var(--radius-lg);
+      padding: 40px 32px; box-shadow: var(--shadow-md);
+      border-top: 4px solid transparent;
+      transition: all var(--transition);
+    }
+    .mvv__card:hover { transform: translateY(-6px); box-shadow: var(--shadow-lg); }
+    .mvv__card--mission { border-top-color: var(--blue-600); }
+    .mvv__card--vision   { border-top-color: var(--green-600); }
+    .mvv__card--values   { border-top-color: #f59e0b; }
+    .mvv__icon {
+      width: 56px; height: 56px; border-radius: var(--radius-md);
+      display: flex; align-items: center; justify-content: center;
+      font-size: 1.4rem; margin-bottom: 24px;
+    }
+    .mvv__card--mission .mvv__icon { background: var(--blue-100); color: var(--blue-600); }
+    .mvv__card--vision   .mvv__icon { background: var(--green-100); color: var(--green-700); }
+    .mvv__card--values   .mvv__icon { background: #fef3c7; color: #b45309; }
+    .mvv__label {
+      font-size: .72rem; font-weight: 700; text-transform: uppercase;
+      letter-spacing: .1em; color: var(--grey-500); margin-bottom: 8px;
+    }
+    .mvv__title {
+      font-family: 'Fraunces', serif; font-size: 1.4rem; font-weight: 600;
+      color: var(--grey-900); margin-bottom: 14px;
+    }
+    .mvv__text { font-size: .92rem; color: var(--grey-600); line-height: 1.75; }
+    .mvv__values-list { display: flex; flex-direction: column; gap: 10px; margin-top: 16px; }
+    .mvv__value-item {
+      display: flex; align-items: center; gap: 10px;
+      font-size: .88rem; font-weight: 600; color: var(--grey-700);
+    }
+    .mvv__value-item i { color: #f59e0b; font-size: .85rem; }
+
+    /* ─── Offerings ─── */
+    .offerings__grid {
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 24px;
+    }
+    .offering__card {
+      background: var(--white); border-radius: var(--radius-lg);
+      padding: 32px 24px; text-align: center;
+      border: 1.5px solid var(--grey-200);
+      transition: all var(--transition); cursor: default;
+    }
+    .offering__card:hover {
+      border-color: var(--blue-400);
+      box-shadow: 0 8px 32px rgba(26,86,219,.1);
+      transform: translateY(-4px);
+    }
+    .offering__icon {
+      width: 64px; height: 64px; border-radius: var(--radius-md);
+      background: var(--blue-50); color: var(--blue-600);
+      font-size: 1.6rem; display: flex; align-items: center;
+      justify-content: center; margin: 0 auto 20px;
+      transition: all var(--transition);
+    }
+    .offering__card:hover .offering__icon {
+      background: var(--blue-600); color: var(--white);
+    }
+    .offering__title {
+      font-family: 'Fraunces', serif; font-size: 1.05rem; font-weight: 600;
+      color: var(--grey-900); margin-bottom: 8px;
+    }
+    .offering__desc { font-size: .85rem; color: var(--grey-600); line-height: 1.6; }
+
+    /* ─── Why Choose Us ─── */
+    .why__grid { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
+    .why__card {
+      background: var(--white); border-radius: var(--radius-md);
+      padding: 28px; display: flex; gap: 20px; align-items: flex-start;
+      box-shadow: var(--shadow-sm); border: 1px solid var(--grey-200);
+      transition: all var(--transition);
+    }
+    .why__card:hover { box-shadow: var(--shadow-md); transform: translateY(-2px); border-color: var(--blue-200); }
+    .why__icon {
+      width: 48px; height: 48px; border-radius: 12px;
+      background: var(--blue-50); color: var(--blue-600);
+      font-size: 1.1rem; display: flex; align-items: center;
+      justify-content: center; flex-shrink: 0;
+    }
+    .why__title { font-size: 1rem; font-weight: 700; color: var(--grey-900); margin-bottom: 6px; }
+    .why__desc { font-size: .88rem; color: var(--grey-600); line-height: 1.65; }
+    .why__visual {
+      background: linear-gradient(135deg, var(--blue-900) 0%, #1a237e 100%);
+      border-radius: var(--radius-lg); padding: 56px 48px;
+      color: var(--white); display: flex; flex-direction: column;
+      justify-content: center;
+    }
+    .why__main { display: grid; grid-template-columns: 1fr 1.3fr; gap: 48px; align-items: center; }
+    .why__numbers { display: flex; flex-direction: column; gap: 28px; }
+    .why__number { border-bottom: 1px solid rgba(255,255,255,.15); padding-bottom: 28px; }
+    .why__number:last-child { border-bottom: none; padding-bottom: 0; }
+    .why__number-val {
+      font-family: 'Fraunces', serif; font-size: 2.4rem; font-weight: 600;
+      color: var(--white); line-height: 1;
+    }
+    .why__number-val span { color: #60d394; }
+    .why__number-label { font-size: .85rem; color: rgba(255,255,255,.65); margin-top: 4px; }
+
+    /* ─── Team ─── */
+    .team__grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 28px; }
+    .team__card {
+      background: var(--white); border-radius: var(--radius-lg);
+      overflow: hidden; box-shadow: var(--shadow-md);
+      transition: all var(--transition);
+    }
+    .team__card:hover { transform: translateY(-6px); box-shadow: var(--shadow-lg); }
+    .team__avatar {
+      height: 220px;
+      display: flex; align-items: center; justify-content: center;
+      font-size: 4rem; position: relative;
+    }
+    .team__avatar--1 { background: linear-gradient(135deg, var(--blue-100) 0%, var(--blue-200, #bfdbfe) 100%); }
+    .team__avatar--2 { background: linear-gradient(135deg, var(--green-100) 0%, #bbf7d0 100%); }
+    .team__avatar--3 { background: linear-gradient(135deg, #fef3c7 0%, #fde68a 100%); }
+    .team__avatar-initials {
+      width: 80px; height: 80px; border-radius: 50%;
+      display: flex; align-items: center; justify-content: center;
+      font-family: 'Fraunces', serif; font-size: 1.8rem; font-weight: 600;
+      color: var(--white);
+    }
+    .team__avatar--1 .team__avatar-initials { background: var(--blue-600); }
+    .team__avatar--2 .team__avatar-initials { background: var(--green-600); }
+    .team__avatar--3 .team__avatar-initials { background: #d97706; }
+    .team__body { padding: 28px; }
+    .team__name {
+      font-family: 'Fraunces', serif; font-size: 1.15rem; font-weight: 600;
+      color: var(--grey-900); margin-bottom: 4px;
+    }
+    .team__role {
+      font-size: .8rem; font-weight: 700; text-transform: uppercase;
+      letter-spacing: .07em; color: var(--blue-600); margin-bottom: 12px;
+    }
+    .team__bio { font-size: .88rem; color: var(--grey-600); line-height: 1.65; margin-bottom: 16px; }
+    .team__socials { display: flex; gap: 10px; }
+    .team__social {
+      width: 34px; height: 34px; border-radius: 8px;
+      background: var(--grey-100); color: var(--grey-600);
+      display: flex; align-items: center; justify-content: center;
+      font-size: .85rem; transition: all var(--transition-fast);
+    }
+    .team__social:hover { background: var(--blue-600); color: var(--white); }
+
+    /* ─── Testimonials ─── */
+    .testimonials__grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+    .testimonial__card {
+      background: var(--white); border-radius: var(--radius-lg);
+      padding: 36px 32px; box-shadow: var(--shadow-md);
+      border: 1px solid var(--grey-200); position: relative;
+      transition: all var(--transition);
+    }
+    .testimonial__card:hover { transform: translateY(-4px); box-shadow: var(--shadow-lg); }
+    .testimonial__quote-mark {
+      font-family: Georgia, serif; font-size: 5rem; line-height: 1;
+      color: var(--blue-100); position: absolute; top: 16px; right: 24px;
+      font-weight: 700; user-select: none;
+    }
+    .testimonial__stars {
+      display: flex; gap: 3px; margin-bottom: 16px;
+      color: #f59e0b; font-size: .9rem;
+    }
+    .testimonial__text {
+      font-size: .95rem; color: var(--grey-700); line-height: 1.75;
+      margin-bottom: 24px; font-style: italic;
+    }
+    .testimonial__author { display: flex; align-items: center; gap: 12px; }
+    .testimonial__avatar {
+      width: 46px; height: 46px; border-radius: 50%;
+      display: flex; align-items: center; justify-content: center;
+      font-family: 'Fraunces', serif; font-weight: 600; font-size: .95rem;
+      color: var(--white);
+    }
+    .testimonial__avatar--1 { background: var(--blue-600); }
+    .testimonial__avatar--2 { background: var(--green-600); }
+    .testimonial__avatar--3 { background: #7c3aed; }
+    .testimonial__name { font-weight: 700; font-size: .92rem; color: var(--grey-900); }
+    .testimonial__role { font-size: .78rem; color: var(--grey-500); }
+
+    /* ─── CTA Banner ─── */
+    .cta-banner {
+      background: linear-gradient(135deg, var(--blue-800) 0%, #1a237e 100%);
+      padding: 96px 0; position: relative; overflow: hidden;
+    }
+    .cta-banner__bg {
+      position: absolute; inset: 0; opacity: .05;
+      background-image: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='%23ffffff'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/svg%3E");
+    }
+    .cta-banner__content {
+      position: relative; z-index: 1; text-align: center;
+    }
+    .cta-banner__eyebrow {
+      display: inline-flex; align-items: center; gap: 8px;
+      background: rgba(255,255,255,.1); border: 1px solid rgba(255,255,255,.2);
+      color: rgba(255,255,255,.9); font-size: .75rem; font-weight: 700;
+      padding: 5px 16px; border-radius: var(--radius-full);
+      letter-spacing: .08em; text-transform: uppercase; margin-bottom: 20px;
+    }
+    .cta-banner__title {
+      font-family: 'Fraunces', serif;
+      font-size: clamp(1.8rem, 4vw, 3rem); font-weight: 600;
+      color: var(--white); line-height: 1.2; margin-bottom: 16px;
+    }
+    .cta-banner__sub {
+      font-size: 1.1rem; color: rgba(255,255,255,.7);
+      max-width: 520px; margin: 0 auto 36px; line-height: 1.65;
+    }
+    .cta-banner__actions { display: flex; gap: 14px; justify-content: center; flex-wrap: wrap; }
+
+    /* ─── Footer ─── */
+    .footer {
+      background: var(--grey-900); color: rgba(255,255,255,.7);
+      padding: 72px 0 0;
+    }
+    .footer__grid {
+      display: grid; grid-template-columns: 2fr 1fr 1fr 1.4fr;
+      gap: 48px; margin-bottom: 56px;
+    }
+    .footer__logo {
+      display: flex; align-items: center; gap: 10px; margin-bottom: 16px;
+      font-family: 'Fraunces', serif; font-size: 1.4rem; font-weight: 600;
+      color: var(--white);
+    }
+    .footer__logo-icon {
+      width: 36px; height: 36px; background: var(--blue-600);
+      border-radius: 8px; display: flex; align-items: center;
+      justify-content: center; font-size: .95rem; color: var(--white);
+    }
+    .footer__logo span { color: #60d394; }
+    .footer__tagline { font-size: .88rem; line-height: 1.7; margin-bottom: 24px; max-width: 280px; }
+    .footer__social { display: flex; gap: 10px; }
+    .footer__social-link {
+      width: 38px; height: 38px; border-radius: 10px;
+      background: rgba(255,255,255,.08); color: rgba(255,255,255,.7);
+      display: flex; align-items: center; justify-content: center;
+      font-size: .95rem; transition: all var(--transition-fast);
+    }
+    .footer__social-link:hover { background: var(--blue-600); color: var(--white); }
+    .footer__col-title {
+      font-size: .75rem; font-weight: 700; text-transform: uppercase;
+      letter-spacing: .1em; color: var(--white); margin-bottom: 20px;
+    }
+    .footer__links { display: flex; flex-direction: column; gap: 10px; }
+    .footer__links a {
+      font-size: .88rem; color: rgba(255,255,255,.6);
+      transition: color var(--transition-fast);
+    }
+    .footer__links a:hover { color: var(--white); }
+    .footer__contact-item {
+      display: flex; align-items: flex-start; gap: 12px;
+      font-size: .88rem; color: rgba(255,255,255,.65);
+      margin-bottom: 14px;
+    }
+    .footer__contact-item i {
+      color: var(--blue-400); margin-top: 2px; flex-shrink: 0;
+    }
+    .footer__bottom {
+      border-top: 1px solid rgba(255,255,255,.08);
+      padding: 20px 0; display: flex; align-items: center;
+      justify-content: space-between; flex-wrap: wrap; gap: 12px;
+    }
+    .footer__bottom-text { font-size: .82rem; color: rgba(255,255,255,.45); }
+    .footer__bottom-links { display: flex; gap: 24px; }
+    .footer__bottom-links a { font-size: .82rem; color: rgba(255,255,255,.45); transition: color var(--transition-fast); }
+    .footer__bottom-links a:hover { color: rgba(255,255,255,.8); }
+
+    /* ─── Scroll Animations ─── */
+    .fade-up {
+      opacity: 0; transform: translateY(30px);
+      transition: opacity 0.6s ease, transform 0.6s ease;
+    }
+    .fade-up.visible { opacity: 1; transform: translateY(0); }
+    .fade-up-delay-1 { transition-delay: .1s; }
+    .fade-up-delay-2 { transition-delay: .2s; }
+    .fade-up-delay-3 { transition-delay: .3s; }
+    .fade-up-delay-4 { transition-delay: .4s; }
+
+    /* ─── Responsive ─── */
+    @media (max-width: 1024px) {
+      .hero__image-col { display: none; }
+      .hero__content { max-width: 100%; }
+      .story__grid { grid-template-columns: 1fr; gap: 48px; }
+      .why__main { grid-template-columns: 1fr; }
+      .why__visual { padding: 40px 32px; }
+      .why__numbers { flex-direction: row; flex-wrap: wrap; gap: 32px; }
+      .footer__grid { grid-template-columns: 1fr 1fr; }
+    }
+    @media (max-width: 768px) {
+      .section { padding: 64px 0; }
+      .navbar__links { display: none; }
+      .navbar__actions .btn { display: none; }
+      .navbar__mobile-toggle { display: block; }
+      .mvv__grid { grid-template-columns: 1fr; }
+      .team__grid { grid-template-columns: 1fr; max-width: 380px; margin: 0 auto; }
+      .testimonials__grid { grid-template-columns: 1fr; }
+      .why__grid { grid-template-columns: 1fr; }
+      .hero__stats { flex-wrap: wrap; gap: 24px; }
+      .footer__grid { grid-template-columns: 1fr; gap: 32px; }
+      .footer__bottom { flex-direction: column; align-items: flex-start; }
+    }
+    @media (max-width: 500px) {
+      .hero { min-height: auto; padding: 80px 0 60px; }
+      .hero__cta { flex-direction: column; }
+      .hero__cta .btn { width: 100%; justify-content: center; }
+      .trust-bar__inner { gap: 20px; justify-content: flex-start; overflow-x: auto; flex-wrap: nowrap; padding-bottom: 4px; }
+    }
+  </style>
+</head>
+<body>
+
+<!-- ═══════════════════════════════════════
+     NAVBAR
+════════════════════════════════════════ -->
+<nav class="navbar">
+  <div class="navbar__inner">
+    <a href="index.php" class="navbar__logo">
+      Medithrex<span>.</span>
+    </a>
+    <div class="navbar__links">
+      <a href="index.php">Home</a>
+      <a href="about.html" class="active">About</a>
+      <a href="products.php">Products</a>
+      <a href="quote.php">Request Quote</a>
+      <a href="contact.php">Contact</a>
+    </div>
+    <div class="navbar__actions">
+      <a href="#" class="btn btn--outline-blue" style="padding: 9px 20px; font-size: .85rem;">
+        <i class="fa-solid fa-cart-shopping"></i> Cart
+      </a>
+      <a href="index.php" class="btn btn--primary" style="padding: 9px 20px; font-size: .85rem;">
+        Shop Now
+      </a>
+    </div>
+    <button class="navbar__mobile-toggle" id="mobileToggle" aria-label="Menu">
+      <i class="fa-solid fa-bars"></i>
+    </button>
+  </div>
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="index.php">Home</a>
+    <a href="#">About</a>
+    <a href="#">Products</a>
+    <a href="#">Categories</a>
+    <a href="#">Contact</a>
+    <a href="index.php" style="color: var(--blue-600); border: none;">Shop Now →</a>
+  </div>
+</nav>
+
+<!-- ═══════════════════════════════════════
+     HERO
+════════════════════════════════════════ -->
+<section class="hero">
+  <div class="hero__bg-pattern"></div>
+  <div class="hero__glow"></div>
+  <div class="hero__glow2"></div>
+
+  <!-- Right side illustration -->
+  <div class="hero__image-col">
+    <div class="hero__image-overlay"></div>
+    <svg viewBox="0 0 600 700" xmlns="http://www.w3.org/2000/svg" class="hero__svg-illustration">
+      <!-- Background -->
+      <rect width="600" height="700" fill="url(#heroGrad)" />
+      <defs>
+        <linearGradient id="heroGrad" x1="0" y1="0" x2="1" y2="1">
+          <stop offset="0%" stop-color="#0d2d5e"/>
+          <stop offset="100%" stop-color="#1a237e"/>
+        </linearGradient>
+      </defs>
+      <!-- Lab circles -->
+      <circle cx="500" cy="120" r="180" fill="rgba(96,165,250,0.06)"/>
+      <circle cx="100" cy="580" r="200" fill="rgba(52,211,153,0.06)"/>
+      <!-- Microscope icon large -->
+      <g transform="translate(200,180)" opacity="0.9">
+        <!-- Stand -->
+        <rect x="95" y="280" width="60" height="12" rx="6" fill="#60a5fa"/>
+        <rect x="118" y="200" width="14" height="84" rx="7" fill="#60a5fa"/>
+        <!-- Arm -->
+        <rect x="90" y="200" width="80" height="14" rx="7" fill="#93c5fd"/>
+        <!-- Lens barrel -->
+        <rect x="126" y="100" width="58" height="104" rx="10" fill="#3b82f6"/>
+        <!-- Objective lenses -->
+        <ellipse cx="155" cy="205" rx="20" ry="8" fill="#1d4ed8"/>
+        <ellipse cx="155" cy="215" rx="14" ry="6" fill="#1e40af"/>
+        <!-- Eyepiece -->
+        <rect x="140" y="60" width="30" height="44" rx="8" fill="#60a5fa"/>
+        <ellipse cx="155" cy="60" rx="14" ry="8" fill="#93c5fd"/>
+        <!-- Stage -->
+        <rect x="75" y="235" width="120" height="12" rx="6" fill="#2563eb"/>
+        <rect x="105" y="247" width="60" height="6" rx="3" fill="#1d4ed8"/>
+        <!-- Light beam -->
+        <polygon points="145,247 155,247 160,290 140,290" fill="rgba(255,255,255,0.08)"/>
+        <!-- Base -->
+        <ellipse cx="155" cy="290" rx="65" ry="18" fill="#1d4ed8"/>
+        <!-- Slide -->
+        <rect x="105" y="230" width="90" height="8" rx="4" fill="#bfdbfe" opacity=".6"/>
+      </g>
+      <!-- DNA helix dots -->
+      <g opacity="0.4">
+        <circle cx="80" cy="200" r="6" fill="#60d394"/>
+        <circle cx="100" cy="230" r="5" fill="#60a5fa"/>
+        <circle cx="80" cy="260" r="6" fill="#60d394"/>
+        <circle cx="100" cy="290" r="5" fill="#60a5fa"/>
+        <circle cx="80" cy="320" r="6" fill="#60d394"/>
+        <circle cx="100" cy="350" r="5" fill="#60a5fa"/>
+      </g>
+      <!-- ECG line -->
+      <polyline points="30,480 80,480 100,440 120,520 140,460 160,480 250,480 270,440 290,520 310,460 330,480 420,480" 
+                fill="none" stroke="#60d394" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" opacity=".5"/>
+      <!-- Cross symbol -->
+      <g transform="translate(460,420)" opacity=".5">
+        <rect x="14" y="0" width="16" height="44" rx="6" fill="#f87171"/>
+        <rect x="0" y="14" width="44" height="16" rx="6" fill="#f87171"/>
+      </g>
+      <!-- Small flask -->
+      <g transform="translate(60,400)" opacity=".6">
+        <path d="M20 0 L20 30 L5 60 Q0 70 10 75 L50 75 Q60 70 55 60 L40 30 L40 0 Z" fill="none" stroke="#a5b4fc" stroke-width="3"/>
+        <ellipse cx="30" cy="60" rx="15" ry="8" fill="rgba(165,180,252,0.3)"/>
+      </g>
+    </svg>
+    <!-- Floating cards -->
+    <div class="hero__floating-card hero__floating-card--1">
+      <div class="hero__card-icon"><i class="fa-solid fa-shield-halved" style="color:#60d394"></i></div>
+      <div class="hero__card-label">Certification</div>
+      <div class="hero__card-value">ISO 9001:2015</div>
+    </div>
+    <div class="hero__floating-card hero__floating-card--2">
+      <div class="hero__card-icon"><i class="fa-solid fa-truck-fast" style="color:#60a5fa"></i></div>
+      <div class="hero__card-label">Delivery Speed</div>
+      <div class="hero__card-value">24 – 72 Hours</div>
+    </div>
+  </div>
+
+  <div class="container">
+    <div class="hero__content">
+      <div class="hero__badge">
+        <div class="hero__badge-dot"></div>
+        Trusted Medical Equipment Partner
+      </div>
+      <h1 class="hero__title">
+        Empowering Healthcare<br>Through <em>Quality Equipment</em>
+      </h1>
+      <p class="hero__sub">
+        Shopymedd connects hospitals, clinics, laboratories, and healthcare professionals with premium medical and laboratory equipment — at prices that make quality care accessible to all.
+      </p>
+      <div class="hero__cta">
+        <a href="index.php" class="btn btn--green btn--lg">
+          <i class="fa-solid fa-cart-shopping"></i> Browse Products
+        </a>
+        <a href="#story" class="btn btn--outline btn--lg">
+          <i class="fa-solid fa-play-circle"></i> Our Story
+        </a>
+      </div>
+      <div class="hero__stats">
+        <div>
+          <div class="hero__stat-value">5,000+</div>
+          <div class="hero__stat-label">Products Available</div>
+        </div>
+        <div>
+          <div class="hero__stat-value">2,400+</div>
+          <div class="hero__stat-label">Satisfied Clients</div>
+        </div>
+        <div>
+          <div class="hero__stat-value">98%</div>
+          <div class="hero__stat-label">Customer Satisfaction</div>
+        </div>
+        <div>
+          <div class="hero__stat-value">12+</div>
+          <div class="hero__stat-label">Countries Served</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════
+     TRUST BAR
+════════════════════════════════════════ -->
+<div class="trust-bar">
+  <div class="trust-bar__inner container">
+    <div class="trust-bar__item"><i class="fa-solid fa-certificate"></i> ISO Certified Products</div>
+    <div class="trust-bar__item"><i class="fa-solid fa-lock"></i> Secure Payments</div>
+    <div class="trust-bar__item"><i class="fa-solid fa-truck-fast"></i> Fast Nationwide Delivery</div>
+    <div class="trust-bar__item"><i class="fa-solid fa-headset"></i> 24/7 Support</div>
+    <div class="trust-bar__item"><i class="fa-solid fa-rotate-left"></i> Easy Returns</div>
+  </div>
+</div>
+
+<!-- ═══════════════════════════════════════
+     COMPANY STORY
+════════════════════════════════════════ -->
+<section class="section" id="story">
+  <div class="container">
+    <div class="story__grid">
+      <!-- Visual -->
+      <div class="story__img-wrap fade-up">
+        <div class="story__visual">
+          <div class="story__icon-grid">
+            <div class="story__icon-tile">
+              <i class="fa-solid fa-microscope" style="color: var(--blue-600);"></i>
+              <span>Lab Tools</span>
+            </div>
+            <div class="story__icon-tile">
+              <i class="fa-solid fa-heart-pulse" style="color: #ef4444;"></i>
+              <span>Diagnostics</span>
+            </div>
+            <div class="story__icon-tile">
+              <i class="fa-solid fa-syringe" style="color: var(--green-600);"></i>
+              <span>Clinical Gear</span>
+            </div>
+            <div class="story__icon-tile">
+              <i class="fa-solid fa-flask" style="color: #7c3aed;"></i>
+              <span>Research</span>
+            </div>
+          </div>
+        </div>
+        <div class="story__img-decoration"></div>
+        <div class="story__img-badge">
+          <div class="story__img-badge-icon">
+            <i class="fa-solid fa-award"></i>
+          </div>
+          <div class="story__img-badge-text">
+            <strong>Since 2018</strong>
+            <span>Serving Healthcare Professionals</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Text -->
+      <div class="story__text fade-up fade-up-delay-1">
+        <div class="section-label"><i class="fa-solid fa-book-open"></i> Our Story</div>
+        <h2 class="section-title">Born From a Passion for Better Healthcare</h2>
+        <p>
+          Shopymedd was founded in 2018 with a simple but powerful conviction: every healthcare provider — whether a large hospital or a rural clinic — deserves access to the same quality of medical and laboratory equipment.
+        </p>
+        <p>
+          Our founders, a team of healthcare professionals and supply-chain specialists, had witnessed firsthand how equipment shortages and unreliable supply chains were compromising patient outcomes. They decided to build something better: a trusted, end-to-end platform that bridges the gap between verified global manufacturers and local healthcare heroes.
+        </p>
+        <p>
+          Today, Shopymedd serves over 2,400 clients across 12 countries — from major teaching hospitals to independent diagnostic labs. Our commitment hasn't changed: to make quality healthcare equipment accessible, affordable, and delivered fast.
+        </p>
+        <a href="index.php" class="btn btn--primary">
+          <i class="fa-solid fa-arrow-right"></i> Explore Our Products
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════
+     MISSION, VISION & VALUES
+════════════════════════════════════════ -->
+<section class="section section--alt" id="mission">
+  <div class="container">
+    <div class="section-header section-header--center fade-up">
+      <div class="section-label"><i class="fa-solid fa-bullseye"></i> Who We Are</div>
+      <h2 class="section-title">Mission, Vision & Values</h2>
+      <p class="section-sub">The principles that guide every decision we make and every product we deliver.</p>
+    </div>
+    <div class="mvv__grid">
+      <div class="mvv__card mvv__card--mission fade-up fade-up-delay-1">
+        <div class="mvv__icon"><i class="fa-solid fa-rocket"></i></div>
+        <div class="mvv__label">Our Mission</div>
+        <div class="mvv__title">Deliver Quality Where It Matters Most</div>
+        <p class="mvv__text">To provide hospitals, clinics, laboratories, and individual healthcare professionals with reliable, certified medical and laboratory equipment — efficiently, affordably, and at scale — so they can focus on what matters most: patient care.</p>
+      </div>
+      <div class="mvv__card mvv__card--vision fade-up fade-up-delay-2">
+        <div class="mvv__icon"><i class="fa-solid fa-eye"></i></div>
+        <div class="mvv__label">Our Vision</div>
+        <div class="mvv__title">A World Where Healthcare Has No Limits</div>
+        <p class="mvv__text">We envision a future where every healthcare facility — regardless of geography or budget — has seamless access to the tools they need. Shopymedd aims to be the leading medical equipment marketplace across Africa and beyond by 2030.</p>
+      </div>
+      <div class="mvv__card mvv__card--values fade-up fade-up-delay-3">
+        <div class="mvv__icon"><i class="fa-solid fa-star"></i></div>
+        <div class="mvv__label">Core Values</div>
+        <div class="mvv__title">What We Stand For</div>
+        <div class="mvv__values-list">
+          <div class="mvv__value-item"><i class="fa-solid fa-check-circle"></i> Quality — Only certified, tested products</div>
+          <div class="mvv__value-item"><i class="fa-solid fa-check-circle"></i> Trust — Transparent pricing, no surprises</div>
+          <div class="mvv__value-item"><i class="fa-solid fa-check-circle"></i> Innovation — Continuously improving our platform</div>
+          <div class="mvv__value-item"><i class="fa-solid fa-check-circle"></i> Accessibility — Making quality affordable for all</div>
+          <div class="mvv__value-item"><i class="fa-solid fa-check-circle"></i> Customer Focus — Your success is our success</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════
+     WHAT WE OFFER
+════════════════════════════════════════ -->
+<section class="section" id="offerings">
+  <div class="container">
+    <div class="section-header section-header--center fade-up">
+      <div class="section-label"><i class="fa-solid fa-box-open"></i> What We Offer</div>
+      <h2 class="section-title">Everything Your Healthcare Facility Needs</h2>
+      <p class="section-sub">From surgical tools to advanced laboratory analyzers — Shopymedd is your one-stop destination.</p>
+    </div>
+    <div class="offerings__grid">
+      <div class="offering__card fade-up fade-up-delay-1">
+        <div class="offering__icon"><i class="fa-solid fa-stethoscope"></i></div>
+        <div class="offering__title">Medical Equipment</div>
+        <p class="offering__desc">Surgical instruments, diagnostic devices, patient monitoring systems, and more from verified manufacturers.</p>
+      </div>
+      <div class="offering__card fade-up fade-up-delay-2">
+        <div class="offering__icon"><i class="fa-solid fa-flask"></i></div>
+        <div class="offering__title">Laboratory Tools</div>
+        <p class="offering__desc">Microscopes, centrifuges, analyzers, reagents, and consumables for clinical and research laboratories.</p>
+      </div>
+      <div class="offering__card fade-up fade-up-delay-3">
+        <div class="offering__icon"><i class="fa-solid fa-tags"></i></div>
+        <div class="offering__title">Competitive Pricing</div>
+        <p class="offering__desc">Direct relationships with manufacturers mean lower prices for you — without any compromise on quality or certification.</p>
+      </div>
+      <div class="offering__card fade-up fade-up-delay-4">
+        <div class="offering__icon"><i class="fa-solid fa-truck-fast"></i></div>
+        <div class="offering__title">Fast Delivery</div>
+        <p class="offering__desc">Same-day dispatch on in-stock items with nationwide delivery within 24–72 hours. Urgent orders? We've got you covered.</p>
+      </div>
+      <div class="offering__card fade-up fade-up-delay-1">
+        <div class="offering__icon"><i class="fa-solid fa-shield-halved"></i></div>
+        <div class="offering__title">Verified Suppliers</div>
+        <p class="offering__desc">Every supplier on our platform undergoes rigorous vetting. ISO certifications, quality audits, and compliance checks are mandatory.</p>
+      </div>
+      <div class="offering__card fade-up fade-up-delay-2">
+        <div class="offering__icon"><i class="fa-solid fa-headset"></i></div>
+        <div class="offering__title">After-Sales Support</div>
+        <p class="offering__desc">Our dedicated support team assists with installation, training, maintenance, and warranty claims — long after delivery.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════
+     WHY CHOOSE US
+════════════════════════════════════════ -->
+<section class="section section--alt" id="why">
+  <div class="container">
+    <div class="why__main">
+      <!-- Left: dark card with numbers -->
+      <div class="why__visual fade-up">
+        <div class="section-label" style="background:rgba(255,255,255,.1); color:rgba(255,255,255,.9);">
+          <i class="fa-solid fa-chart-line"></i> By the Numbers
+        </div>
+        <h2 class="section-title" style="color:var(--white); margin-bottom:40px;">Trusted by Healthcare Professionals</h2>
+        <div class="why__numbers">
+          <div class="why__number">
+            <div class="why__number-val">2,400<span>+</span></div>
+            <div class="why__number-label">Satisfied clients across hospitals, clinics & labs</div>
+          </div>
+          <div class="why__number">
+            <div class="why__number-val">5,000<span>+</span></div>
+            <div class="why__number-label">Products in our catalogue, updated weekly</div>
+          </div>
+          <div class="why__number">
+            <div class="why__number-val">98<span>%</span></div>
+            <div class="why__number-label">Customer satisfaction score (last 12 months)</div>
+          </div>
+          <div class="why__number">
+            <div class="why__number-val">12<span>+</span></div>
+            <div class="why__number-label">Countries served with international shipping</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right: reason cards -->
+      <div>
+        <div class="section-header fade-up">
+          <div class="section-label"><i class="fa-solid fa-thumbs-up"></i> Why Choose Us</div>
+          <h2 class="section-title">Why Thousands Choose Shopymedd</h2>
+          <p class="section-sub">We don't just sell equipment — we build long-term partnerships with healthcare providers.</p>
+        </div>
+        <div class="why__grid">
+          <div class="why__card fade-up fade-up-delay-1">
+            <div class="why__icon"><i class="fa-solid fa-medal"></i></div>
+            <div>
+              <div class="why__title">Premium Quality Guaranteed</div>
+              <p class="why__desc">Every product is sourced from ISO-certified manufacturers and undergoes quality verification before listing.</p>
+            </div>
+          </div>
+          <div class="why__card fade-up fade-up-delay-2">
+            <div class="why__icon"><i class="fa-solid fa-wallet"></i></div>
+            <div>
+              <div class="why__title">Competitive Pricing</div>
+              <p class="why__desc">Direct manufacturer partnerships eliminate middlemen, passing savings directly to you.</p>
+            </div>
+          </div>
+          <div class="why__card fade-up fade-up-delay-3">
+            <div class="why__icon"><i class="fa-solid fa-headset"></i></div>
+            <div>
+              <div class="why__title">Reliable Customer Support</div>
+              <p class="why__desc">Our expert support team is available 7 days a week via phone, WhatsApp, and email.</p>
+            </div>
+          </div>
+          <div class="why__card fade-up fade-up-delay-4">
+            <div class="why__icon"><i class="fa-solid fa-lock"></i></div>
+            <div>
+              <div class="why__title">Secure Payment Options</div>
+              <p class="why__desc">M-Pesa, bank transfer, card payments, and purchase orders — all with SSL-encrypted transactions.</p>
+            </div>
+          </div>
+          <div class="why__card fade-up fade-up-delay-1">
+            <div class="why__icon"><i class="fa-solid fa-boxes-stacked"></i></div>
+            <div>
+              <div class="why__title">Wide Product Range</div>
+              <p class="why__desc">Over 5,000 products across 40+ categories — from basic consumables to high-tech analyzers.</p>
+            </div>
+          </div>
+          <div class="why__card fade-up fade-up-delay-2">
+            <div class="why__icon"><i class="fa-solid fa-rotate-left"></i></div>
+            <div>
+              <div class="why__title">Hassle-Free Returns</div>
+              <p class="why__desc">30-day return policy on most products. If something's not right, we'll make it right.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════
+     TEAM
+════════════════════════════════════════ -->
+<section class="section" id="team">
+  <div class="container">
+    <div class="section-header section-header--center fade-up">
+      <div class="section-label"><i class="fa-solid fa-users"></i> The Team</div>
+      <h2 class="section-title">The People Behind Shopymedd</h2>
+      <p class="section-sub">A passionate team of healthcare professionals, engineers, and logistics experts working to transform medical equipment access.</p>
+    </div>
+    <div class="team__grid">
+      <div class="team__card fade-up fade-up-delay-1">
+        <div class="team__avatar team__avatar--1">
+          <div class="team__avatar-initials">DM</div>
+        </div>
+        <div class="team__body">
+          <div class="team__name">Dr. David Mwangi</div>
+          <div class="team__role">Co-Founder & CEO</div>
+          <p class="team__bio">A former clinical specialist with 14 years of experience, David co-founded Shopymedd after struggling to source quality equipment for his hospital. His vision drives our mission every day.</p>
+          <div class="team__socials">
+            <a href="#" class="team__social"><i class="fa-brands fa-linkedin-in"></i></a>
+            <a href="#" class="team__social"><i class="fa-brands fa-twitter"></i></a>
+            <a href="#" class="team__social"><i class="fa-solid fa-envelope"></i></a>
+          </div>
+        </div>
+      </div>
+      <div class="team__card fade-up fade-up-delay-2">
+        <div class="team__avatar team__avatar--2">
+          <div class="team__avatar-initials">AK</div>
+        </div>
+        <div class="team__body">
+          <div class="team__name">Amina Kamau</div>
+          <div class="team__role">Co-Founder & COO</div>
+          <p class="team__bio">With a background in healthcare supply chain management, Amina oversees our operations, supplier relationships, and logistics — ensuring every order arrives on time and in perfect condition.</p>
+          <div class="team__socials">
+            <a href="#" class="team__social"><i class="fa-brands fa-linkedin-in"></i></a>
+            <a href="#" class="team__social"><i class="fa-brands fa-twitter"></i></a>
+            <a href="#" class="team__social"><i class="fa-solid fa-envelope"></i></a>
+          </div>
+        </div>
+      </div>
+      <div class="team__card fade-up fade-up-delay-3">
+        <div class="team__avatar team__avatar--3">
+          <div class="team__avatar-initials">JO</div>
+        </div>
+        <div class="team__body">
+          <div class="team__name">James Odhiambo</div>
+          <div class="team__role">Head of Product & Technology</div>
+          <p class="team__bio">James leads our engineering team, building the platform that makes buying medical equipment as seamless as possible. He's passionate about using technology to solve real healthcare challenges.</p>
+          <div class="team__socials">
+            <a href="#" class="team__social"><i class="fa-brands fa-linkedin-in"></i></a>
+            <a href="#" class="team__social"><i class="fa-brands fa-github"></i></a>
+            <a href="#" class="team__social"><i class="fa-solid fa-envelope"></i></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════
+     TESTIMONIALS
+════════════════════════════════════════ -->
+<section class="section section--alt" id="testimonials">
+  <div class="container">
+    <div class="section-header section-header--center fade-up">
+      <div class="section-label"><i class="fa-solid fa-quote-left"></i> Testimonials</div>
+      <h2 class="section-title">What Our Clients Say</h2>
+      <p class="section-sub">Don't just take our word for it — hear from the healthcare professionals who trust us every day.</p>
+    </div>
+    <div class="testimonials__grid">
+      <div class="testimonial__card fade-up fade-up-delay-1">
+        <div class="testimonial__quote-mark">"</div>
+        <div class="testimonial__stars">
+          <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+        </div>
+        <p class="testimonial__text">Shopymedd transformed our procurement process. We ordered a hematology analyzer on a Monday and it was installed and running by Thursday. The quality and after-sales support have been exceptional.</p>
+        <div class="testimonial__author">
+          <div class="testimonial__avatar testimonial__avatar--1">NT</div>
+          <div>
+            <div class="testimonial__name">Dr. Nancy Thairu</div>
+            <div class="testimonial__role">Lab Director, Nairobi General Hospital</div>
+          </div>
+        </div>
+      </div>
+      <div class="testimonial__card fade-up fade-up-delay-2">
+        <div class="testimonial__quote-mark">"</div>
+        <div class="testimonial__stars">
+          <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+        </div>
+        <p class="testimonial__text">As a small private clinic, we always struggled to afford quality equipment. Shopymedd's competitive prices and financing options made it possible for us to equip our facility to a standard we only dreamed of.</p>
+        <div class="testimonial__author">
+          <div class="testimonial__avatar testimonial__avatar--2">BO</div>
+          <div>
+            <div class="testimonial__name">Dr. Bernard Otieno</div>
+            <div class="testimonial__role">Founder, Brightlife Medical Clinic</div>
+          </div>
+        </div>
+      </div>
+      <div class="testimonial__card fade-up fade-up-delay-3">
+        <div class="testimonial__quote-mark">"</div>
+        <div class="testimonial__stars">
+          <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star-half-stroke"></i>
+        </div>
+        <p class="testimonial__text">I've placed over 30 orders with Shopymedd for our research institute. The product range is impressive, the prices are transparent, and their customer service team genuinely knows their products. Highly recommended.</p>
+        <div class="testimonial__author">
+          <div class="testimonial__avatar testimonial__avatar--3">FM</div>
+          <div>
+            <div class="testimonial__name">Prof. Fatuma Mohamed</div>
+            <div class="testimonial__role">Head of Research, East Africa Medical Institute</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════
+     CTA BANNER
+════════════════════════════════════════ -->
+<section class="cta-banner">
+  <div class="cta-banner__bg"></div>
+  <div class="container">
+    <div class="cta-banner__content fade-up">
+      <div class="cta-banner__eyebrow">
+        <i class="fa-solid fa-users"></i> Join Our Growing Community
+      </div>
+      <h2 class="cta-banner__title">Join Thousands of Satisfied<br>Healthcare Professionals</h2>
+      <p class="cta-banner__sub">
+        Browse over 5,000 certified medical and laboratory products. Fast delivery. Competitive pricing. Unmatched support.
+      </p>
+      <div class="cta-banner__actions">
+        <a href="index.php" class="btn btn--green btn--lg">
+          <i class="fa-solid fa-cart-shopping"></i> Shop Now
+        </a>
+        <a href="#" class="btn btn--outline btn--lg">
+          <i class="fa-solid fa-phone"></i> Contact Us
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════
+     FOOTER
+════════════════════════════════════════ -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer__grid">
+      <!-- Brand -->
+      <div>
+        <div class="footer__logo">
+          <div class="footer__logo-icon"><i class="fa-solid fa-kit-medical"></i></div>
+          Shopymedd<span>.</span>
+        </div>
+        <p class="footer__tagline">Your trusted partner for medical and laboratory equipment. Quality. Speed. Support.</p>
+        <div class="footer__social">
+          <a href="#" class="footer__social-link"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="#" class="footer__social-link"><i class="fa-brands fa-twitter"></i></a>
+          <a href="#" class="footer__social-link"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#" class="footer__social-link"><i class="fa-brands fa-linkedin-in"></i></a>
+          <a href="#" class="footer__social-link"><i class="fa-brands fa-whatsapp"></i></a>
+        </div>
+      </div>
+
+      <!-- Quick Links -->
+      <div>
+        <div class="footer__col-title">Quick Links</div>
+        <div class="footer__links">
+          <a href="index.php">Home</a>
+          <a href="#">About Us</a>
+          <a href="#">Products</a>
+          <a href="#">Categories</a>
+          <a href="#">Blog</a>
+          <a href="#">Careers</a>
+        </div>
+      </div>
+
+      <!-- Categories -->
+      <div>
+        <div class="footer__col-title">Categories</div>
+        <div class="footer__links">
+          <a href="#">Diagnostic Equipment</a>
+          <a href="#">Lab Instruments</a>
+          <a href="#">Surgical Tools</a>
+          <a href="#">Patient Monitoring</a>
+          <a href="#">Consumables</a>
+          <a href="#">PPE & Safety</a>
+        </div>
+      </div>
+
+      <!-- Contact -->
+      <div>
+        <div class="footer__col-title">Contact Us</div>
+        <div class="footer__contact-item">
+          <i class="fa-solid fa-location-dot"></i>
+          <span>Westlands Business Park, Nairobi, Kenya</span>
+        </div>
+        <div class="footer__contact-item">
+          <i class="fa-solid fa-phone"></i>
+          <span>+254 700 123 456</span>
+        </div>
+        <div class="footer__contact-item">
+          <i class="fa-brands fa-whatsapp"></i>
+          <span>+254 700 123 456 (WhatsApp)</span>
+        </div>
+        <div class="footer__contact-item">
+          <i class="fa-solid fa-envelope"></i>
+          <span>support@shopymedd.com</span>
+        </div>
+        <div class="footer__contact-item">
+          <i class="fa-solid fa-clock"></i>
+          <span>Mon – Sat: 8:00 AM – 6:00 PM</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer__bottom">
+      <span class="footer__bottom-text">© 2025 Shopymedd. All rights reserved. Empowering Healthcare Through Quality Equipment.</span>
+      <div class="footer__bottom-links">
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms of Service</a>
+        <a href="#">Shipping Policy</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script>
+  /* ── Mobile Menu ── */
+  const toggle = document.getElementById('mobileToggle');
+  const mobileMenu = document.getElementById('mobileMenu');
+  toggle.addEventListener('click', () => {
+    mobileMenu.classList.toggle('open');
+    const icon = toggle.querySelector('i');
+    icon.className = mobileMenu.classList.contains('open')
+      ? 'fa-solid fa-xmark'
+      : 'fa-solid fa-bars';
+  });
+
+  /* ── Scroll Animations ── */
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('visible');
+      }
+    });
+  }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+
+  document.querySelectorAll('.fade-up').forEach(el => observer.observe(el));
+
+  /* ── Navbar scroll effect ── */
+  window.addEventListener('scroll', () => {
+    const navbar = document.querySelector('.navbar');
+    navbar.style.boxShadow = window.scrollY > 20
+      ? '0 2px 20px rgba(0,0,0,.08)'
+      : 'none';
+  });
+</script>
+</body>
+</html>
